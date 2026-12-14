@@ -74,22 +74,24 @@ export function HomePage({ seo, onNavigate }: HomePageProps) {
                 pricing, and safe delivery.
               </p>
 
-              <div className="flex flex-wrap items-center gap-4 pt-2">
+              <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-4 pt-2">
                 <button
                   type="button"
                   onClick={scrollToQuote}
-                  className="min-h-[52px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-base font-semibold text-white bg-[#0F2D4A] hover:bg-[#173E66] active:scale-[0.98] rounded-xl transition-all duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2D4A]"
+                  className="min-h-[48px] sm:min-h-[52px] inline-flex items-center justify-center gap-1.5 sm:gap-2.5 px-3 sm:px-7 py-3 sm:py-3.5 text-[13px] sm:text-base font-semibold text-white bg-[#0F2D4A] hover:bg-[#173E66] active:scale-[0.98] rounded-xl transition-all duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2D4A]"
                 >
                   <span>Get a Free Quote</span>
-                  <ArrowRight className="w-5 h-5" aria-hidden="true" />
+                  <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" aria-hidden="true" />
                 </button>
 
                 <a
                   href="tel:+919909969205"
-                  className="min-h-[52px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-base font-semibold text-[#0F2D4A] bg-white border border-[#0F2D4A]/20 hover:border-[#0F2D4A] rounded-xl transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2D4A]"
+                  className="min-h-[48px] sm:min-h-[52px] inline-flex items-center justify-center gap-1.5 sm:gap-2.5 px-2.5 sm:px-6 py-3 sm:py-3.5 text-[13px] sm:text-base font-semibold text-[#0F2D4A] bg-white border border-[#0F2D4A]/20 hover:border-[#0F2D4A] rounded-xl transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2D4A]"
                 >
-                  <PhoneCall className="w-4 h-4 text-[#0F2D4A]" aria-hidden="true" />
-                  <span className="font-mono tabular-nums">{COMPANY_INFO.primaryPhone}</span>
+                  <PhoneCall className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#0F2D4A] shrink-0" aria-hidden="true" />
+                  <span className="font-mono tabular-nums tracking-tight sm:tracking-normal">
+                    {COMPANY_INFO.primaryPhone}
+                  </span>
                 </a>
               </div>
             </motion.div>
