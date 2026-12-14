@@ -1,7 +1,7 @@
 import { MapPin, Phone, Mail, ArrowUpRight } from 'lucide-react';
 import { RoutePath } from '../config/seoConfig';
 import { COMPANY_INFO } from '../data/transportData';
-import { SafeImage } from './SafeImage';
+import { KanaiyaFullLogoSvg } from './KanaiyaFullLogoSvg';
 
 interface FooterProps {
   onNavigate: (path: RoutePath) => void;
@@ -20,19 +20,11 @@ export function Footer({ onNavigate }: FooterProps) {
           {/* Brand Heritage Block */}
           <div className="lg:col-span-4 space-y-5">
             <div className="inline-block bg-white rounded-xl p-3 border border-[#9FADD6]/30">
-              <SafeImage
-                src="/assets/aistudio/logo_256d6a20.webp"
-                alt="Shree Kanaiya Transport Service – Since 2001"
-                className="h-14 w-auto object-contain"
-                fallbackTitle="Shree Kanaiya Transport Service"
-              />
+              <KanaiyaFullLogoSvg className="h-14 w-auto" />
             </div>
             <p className="text-sm leading-relaxed text-[#9FADD6] max-w-sm">
-              Trusted commercial cargo, Full Truck Load (FTL), part-load parcel, and certified
-              hazardous freight service operating across 23+ Gujarat hubs since 2001.
-            </p>
-            <p className="text-xs text-white/75 tracking-wide">
-              25+ Years Operational Heritage · 23+ Connected Branches
+              Trusted parcel, Full Truck Load, and commercial goods transport across 23+ Gujarat
+              cities since 2001.
             </p>
           </div>
 
